@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kylie Cannon | Enablement and change management</title>
-<meta name="description" content="Kylie Cannon turns complex change into clear plans and ready teams. Enablement, change management, onboarding programs and AI workflows.">
+<title>Kylie Cannon | Strategic Program Manager</title>
+<meta name="description" content="Kylie Cannon finds where work breaks down and builds the fix. Program management, process improvement, change and adoption, and AI workflows.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=League+Spartan:wght@600;700&display=swap" rel="stylesheet">
@@ -69,7 +69,9 @@
   .hero { padding: 96px 0 96px; }
   .hero { overflow: hidden; }
   .hero .text { position: relative; z-index: 1; max-width: 620px; }
-  .hero .arch { position: absolute; z-index: 0; right: 4%; bottom: 48px; width: min(520px, 70vw); }
+  .hero .layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); gap: 56px; align-items: center; }
+  .portrait { position: relative; z-index: 1; margin: 0; aspect-ratio: 4 / 5; border-radius: 999px 999px 0 0; overflow: hidden; background: var(--sage); }
+  .portrait img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center top; }
   .hero .sun { position: absolute; z-index: 0; top: -70px; right: -80px; width: 140px; height: 140px; border-radius: 50%; background: var(--burnt-orange); }
   .hero h1 { margin-bottom: 20px; }
   .hero .lede { max-width: 560px; }
@@ -156,6 +158,7 @@
   @media (max-width: 960px) {
     .path-grid, .hero .layout, .ai .layout, .connect .layout, .cards { grid-template-columns: 1fr; }
     .connect .art { display: none; }
+    .hero .portrait { max-width: 320px; }
 
     .proof ul { grid-template-columns: repeat(2, 1fr); }
     .timeline { grid-template-columns: 1fr; gap: 28px; }
@@ -206,18 +209,20 @@
   <!-- 1. HERO -->
   <section class="hero" aria-labelledby="hero-title">
     <span class="sun" aria-hidden="true"></span>
-    <svg class="arch" viewBox="0 0 520 330" aria-hidden="true"><path d="M60 330 V190 A150 150 0 0 1 460 190 V330 Z" fill="#c4d0b9"/></svg>
     <div class="wrap layout">
       <div class="text">
-        <p class="eyebrow" style="color: var(--gray-800)">Enablement · Change · Customer engagement</p>
-        <h1 id="hero-title">I turn complex change into clear plans and ready teams</h1>
-        <p class="lede">I lead cross-functional enablement and change work from discovery through rollout and evaluation.</p>
+        <p class="eyebrow" style="color: var(--gray-800)">Program management · Process improvement · Change &amp; adoption</p>
+        <h1 id="hero-title">I find where work breaks down, and build the fix.</h1>
+        <p class="lede">I lead cross-functional programs from diagnosing the problem through rollout and adoption, so the fix actually sticks.</p>
         <p class="caption" style="color: var(--gray-800); margin: 0">Based in Arvada, CO · Open to Denver metro, hybrid or remote</p>
         <div class="btn-row">
-          <a class="btn btn-primary" href="#paths">Find your fit</a>
+          <a class="btn btn-primary" href="#paths">See my work</a>
           <a class="btn btn-secondary" href="https://drive.google.com/file/d/1vwVWTAD8m_FWe_J-btfRCino6f-7p7Vy/view?usp=sharing" target="_blank" rel="noopener">View my resume</a>
         </div>
       </div>
+      <figure class="portrait">
+        <img src="Screenshot_20261110_132106_Gallery.jpg" alt="Kylie Cannon" width="800" height="1000">
+      </figure>
     </div>
   </section>
 
